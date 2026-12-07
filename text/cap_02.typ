@@ -420,7 +420,7 @@ especificidades desse fenômeno. Hoje, é possível identificar estudos sobre ti
 
 == ATENÇÃO CONJUNTA VIRTUAL
 
-Partindo da Atenção Conjunta em seu formato convencional — caracterizado pela interação presencial e face a face entre dois indivíduos voltados a um objeto físico específico —, cabe questionar a possibilidade de manifestação de outros arranjos desse fenômeno. A literatura científica demonstra a viabilidade dessa ampliação conceitual, especialmente a partir dos estudos de Costa Filho (#cite(<costa_filho2011>, form: "year") #cite(<costa_filho2016>, form: "year") #cite(<costa_filho2017>, form: "year")#cite(<costa_filho-marianne2018>, form: "year")) sobre a Atenção Conjunta operada fora do eixo tríadico clássico (mãe, criança e objeto), nos quais o autor constatou uma alternância atencional dinâmica entre sujeitos situados em espaços distintos. Especificamente em sua pesquisa de mestrado, Costa Filho (2011) identificou que a relação estabelecida entre a criança e a obra audiovisual Desenho Animado Pocoyo propiciou, em um mesmo ambiente interacional, duas modalidades distintas de atenção conjunta: a primeira, de caráter clássico, consistiu na coatenção presencial entre dois sujeitos físicos em uma mesma cena, categorizada pelo pesquisador como formato real #footnote[O termo real, virtual, atual, são categorias que serão discutidas na próximas seções.]; a segunda, denominada formato virtual, caracterizou-se pelo engajamento atencional no qual a criança passou a interagir diretamente com o narrador da animação.
+Partindo da Atenção Conjunta em seu formato convencional — caracterizado pela interação presencial e face a face entre dois indivíduos voltados a um objeto físico específico — cabe questionar a possibilidade de manifestação de outros arranjos desse fenômeno. A literatura científica demonstra a viabilidade dessa ampliação conceitual, especialmente a partir dos estudos de Costa Filho (#cite(<costa_filho2011>, form: "year") #cite(<costa_filho2016>, form: "year") #cite(<costa_filho2017>, form: "year")#cite(<costa_filho-marianne2018>, form: "year")) sobre a Atenção Conjunta operada fora do eixo tríadico clássico (mãe, criança e objeto), nos quais o autor constatou uma alternância atencional dinâmica entre sujeitos situados em espaços distintos. Especificamente, em sua pesquisa de mestrado, Costa Filho (2011) identificou que a relação estabelecida entre a criança e a obra audiovisual desenho animado Pocoyo propiciou, em um mesmo ambiente interacional, duas modalidades distintas de atenção conjunta: a primeira, de caráter clássico, consistiu na coatenção presencial entre dois sujeitos físicos em uma mesma cena, categorizada pelo pesquisador como formato real #footnote[O termo real, virtual, atual, são categorias que serão discutidas na próximas seções.]; a segunda, denominada formato virtual, caracterizou-se pelo engajamento atencional no qual a criança passou a interagir diretamente com o narrador da animação.
 
 Essa nova dinâmica interacional revelou uma modalidade inédita de manifestação da Atenção Conjunta (AC), operacionalizada mesmo diante da ausência de um interlocutor coautêntico no espaço físico imediato. Na cena em tela, a criança, o objeto e o narrador virtual — exercendo o papel de um tipo diferenciado de interlocutor, no caso do desenho animado Pocoyo — engajaram-se em um fluxo interativo convergente, ensejando a emergência de uma especificidade atencional denominada Atenção Conjunta Virtual (ACV). Essa categoria conceitual é definida por #cite(<costa_filho-marianne2018>, form: "prose", supplement: [p. 515]) como um "acontecimento entre sujeitos que interagem em espaços diferentes". Nessa mesma perspectiva analítica, os autores assinalam que a mediação virtual reconfigura os papéis tradicionais da tríade interacional, alterando não apenas os canais de engajamento perceptivo, mas também a própria natureza da reciprocidade comunicativa.
 
@@ -501,10 +501,10 @@ até a velhice. Partindo da fase do bebê representada pela silhueta preta de um
 // ============== FIGURA ============== 
 
 A imagem retrata como se dá o virtual no contexto biológico: Ao nascer, o ser humano
-está “programado” para passar por todos os estágios retratados na imagem 05 que vai do
+está “programado” para passar por todos os estágios retratados na @a_oposicao_entre_o_virtual_e_o_real que vai do
 nascimento até a velhice, porém enquanto ainda não ocorreram, estarão no plano virtual. No
 momento que o ser humano chega em uma determinada fase da vida como por exemplo a
-segunda infância, conforme é possível visualizar na imagem no tom de cinza mais escuro, com
+segunda infância, conforme é possível visualizar na @a_oposicao_entre_o_virtual_e_o_real, no tom de cinza mais escuro, com
 a seta especificando como atual, dizemos que ocorreu uma atualização de um estágio. É a
 materialização daquilo que era virtual e agora torna-se real.
 
@@ -611,11 +611,11 @@ Assim, quando o processo triádico de interação se torna mais complexo, envolv
 == A ATENÇÃO CONJUNTA DIGITAL
 
 As inovações tecnológicas sempre trouxeram consigo novas maneiras de ver o mundo, de agir e de interagir com ele. Foi assim com a escrita, com o telefone e com a criação dos
-computadores. A era digital, como um conceito amplo, não possui uma data específica de surgimento, mas pode ser associada ao desenvolvimento e à disseminação das tecnologias digitais ao longo do século XX e início do século XXI.  O digital é uma tecnologia eletrônica que usa dois estados, positivo e não positivo, para produzir, armazenar e processar dados. Esses estados são gerados por impulsos elétricos dentro de uma máquina, nos quais cada pulso elétrico é considerado positivo e representado pelo número 1, e a ausência desse impulso corresponde ao estado não positivo, representado pelo número 0.
+computadores. A era digital, como um conceito amplo, não possui uma data específica de surgimento, mas pode ser associada ao desenvolvimento e à disseminação das tecnologias digitais ao longo do século XX e início do século XXI.  O digital é uma tecnologia eletrônica que usa dois estados, o positivo e o não positivo, para produzir, armazenar e processar dados. Esses estados são gerados por impulsos elétricos dentro de uma máquina, nos quais cada pulso elétrico é considerado positivo e representado pelo número 1 e a ausência desse impulso corresponde ao estado não positivo, representado pelo número 0.
 
-Portanto, os dados transmitidos ou armazenados com tecnologias digitais são expressos como uma sequência de 0's (zeros) e 1's (uns); esse formato numérico é conhecido como o sistema binário. Cada um desses dígitos de estado é chamado de bit (e uma sequência de bits que um computador pode endereçar individualmente como um grupo é um byte). A digitalização envolve a conversão de dados analógicos (como som, imagens ou informações contínuas) em formato digital, que pode ser armazenado, processado e transmitido por dispositivos eletrônicos, como computadores e smartphones.
+Portanto os dados transmitidos ou armazenados com tecnologias digitais são expressos como uma sequência de 0's (zeros) e 1's (uns); esse formato numérico é conhecido como o sistema binário. Cada um desses dígitos de estado é chamado de bit (enquanto uma sequência de 8 bits que o computador endereça individualmente como um grupo recebe o nome de byte). A digitalização envolve a conversão de dados analógicos (como som, imagens ou informações contínuas) em formato digital, que pode ser armazenado, processado e transmitido por dispositivos eletrônicos, como computadores e smartphones.
 
-O advento da internet e, concomitantemente, das Tecnologias Digitais de Informação e Comunicação (TDIC) contribuiu para a disseminação da comunicação. Os sujeitos estão cada dia mais conectados ou utilizando algum recurso tecnológico (cf. Rêgo Barros, #cite(<barros2018>, form: "year")). Em ambiente virtual, somos levados a estabelecer comportamentos que não cabem no mundo real,
+O advento da internet e, concomitantemente, das Tecnologias Digitais de Informação e Comunicação (TDIC) contribuiram para a disseminação da comunicação. Os sujeitos estão cada dia mais conectados ou utilizando algum recurso tecnológico (cf. Rêgo Barros, #cite(<barros2018>, form: "year")). Em ambiente virtual, somos levados a estabelecer comportamentos que não cabem no mundo real,
 assim como passamos a tecer outras linguagens.
 
 Antes restrita a pequenos grupos, sobretudo formados por adultos, as tecnologias digitais já fazem parte da realidade do ser humano e têm modificado o cotidiano e os tipos de relações sociais, inclusive das crianças. Acostumadas à presença das mais diversas formas tecnológicas, é difícil encontrar uma criança que não saiba mexer em um celular. Muitas delas já utilizam equipamentos como smartphones e tablets muito antes de dominarem a aquisição da linguagem oral ou escrita. Esse fato corrobora com o que Rêgo Barros (#cite(<barros2018>, form: "year")) já afirmara ainda em 2014 que quase 47% da população brasileira já acessavam a internet pelo celular, sete anos depois esse número saltou para 64% em 2021, segundo a última pesquisa realizada pelo Comitê Gestor da Internet no Brasil (#cite(<cgibr2024ticdomicilios>, form: "year")).
@@ -670,7 +670,7 @@ O grau de complexidade e interconexão evidenciado na Atenção Conjunta Virtual
 
 Essa crescente no processo de interação triádica promovida pelo desenvolvimento das habilidades cognitivas e sociais é fundamental para a aquisição da linguagem. Segundo Bruner (#cite(<Wood_bruner_ross1976>, form: "year")), a criança, ao adquirir a linguagem, escalona seu aprendizado por meio de resoluções de problemas que normalmente podem ser atingidas sem nenhuma ajuda; esse escalonamento confere a ela uma autonomia comunicativa pela qual podemos inferir que já adquiriu as habilidades necessárias ao uso básico das estruturas linguísticas de sua língua. Porém, dentro de um contexto social, Bruner (#cite(<Wood_bruner_ross1976>, form: "year")) afirma que a criança passa a atuar em uma instância de modelagem e imitação ao interagir com os adultos, ocorrendo um tipo de “processo de ‘andaime’” #cite(<Wood_bruner_ross1976>, supplement: [p.90]). Esse termo "andaime" é usado metaforicamente para descrever as estruturas de apoio que os educadores oferecem aos aprendizes à medida que se envolvem em tarefas ou conceitos mais complexos. Dessa forma, possibilita-se à criança passar a fazer coisas que estariam além de suas capacidades.
 
-Tomasello (2019, p. 72) afirma que, em um determinado período (4 a 5 anos), há um equilíbrio entre a ação de imitar o outro e a decisão de utilizar suas habilidades cognitivas de forma autônoma. Esse processo de andaime é potencializado quando a interação com o outro passa a ser feita por meio do diálogo, pois é nesse contexto que a Atenção Conjunta Virtual e, posteriormente, a Atenção Conjunta Digital começam a se manifestar. O andaime é muito mais que uma ajuda; é uma forma especial de suporte que as crianças (alunos) têm para o crescimento de novas habilidades, conceitos ou níveis de compreensão, de acordo com Gibbons (2015). Dentro do nosso estudo, o uso do livro interativo digital pelas crianças constitui um momento de atualização de tudo o que foi construído entre os 9 e 24 meses, pois o conceito de andaime, desenvolvido por Bruner, equivale à superposição das camadas mais básicas da Atenção Conjunta que deram a sustentação para a criança passar da AC para a ACV, até chegar à Atenção Conjunta Digital na contemporaneidade
+Tomasello (2019, p. 72) afirma que, em um determinado período (4 a 5 anos), há um equilíbrio entre a ação de imitar o outro e a decisão de utilizar suas habilidades cognitivas de forma autônoma. Esse processo de andaime é potencializado quando a interação com o outro passa a ser feita por meio do diálogo, pois é nesse contexto que a Atenção Conjunta Virtual e, posteriormente, a Atenção Conjunta Digital começam a se manifestar. O andaime é muito mais que uma ajuda; é uma forma especial de suporte que as crianças (alunos) têm para o crescimento de novas habilidades, conceitos ou níveis de compreensão, de acordo com Gibbons (#cite(<gibbons2015scaffolding>, form: "year")). Dentro do nosso estudo, o uso do livro interativo digital pelas crianças constitui um momento de atualização de tudo o que foi construído entre os 9 e 24 meses, pois o conceito de andaime, desenvolvido por Bruner, equivale à superposição das camadas mais básicas da Atenção Conjunta que deram a sustentação para a criança passar da AC para a ACV, até chegar à Atenção Conjunta Digital na contemporaneidade
 
 E essa Atenção Conjunta Digital começa a acontecer só depois que a criança começa a
 utilizar os equipamentos eletrônicos digitais como smartphones e tablets. Esses dispositivos podem promover processos de atenção conjunta. Mas para que isso ocorra, é fundamental que os conteúdos presentes nesses dispositivos sejam pensados para promover a Atenção Conjunta Digital. Assim, acreditamos que ACD aplicada nos Livros Digitais, de forma correta, produzirá interação entre a criança e o objeto. Quando isso acontece, muda o processo de leitura diádica, que é o foco natural, para uma leitura triádica com foco na interação com um interlocutor, passando a resultar, assim, nessa nova forma de atenção a que demos o nome de Atenção Conjunta Digital.
@@ -680,48 +680,44 @@ Chamamos a atenção para a compreensão de que entendemos o Livro Interativo Di
 
 Abro aqui um parêntese para esclarecer que, quando nos referimos a uma leitura passiva, estamos relacionando esse termo diretamente com a aprendizagem ativa, que pode ser considerada um conceito abrangente, com a leitura ativa sendo uma de suas formas específicas.
 
-A forma como alguém realiza a sua leitura impacta diretamente no seu aprendizado.
-Para Bonwell; Eison (1991), muitos professores acreditam que toda aprendizagem é ativa por natureza, argumentando que os alunos estão envolvidos ativamente mesmo durante palestras formais na sala de aula. No entanto, segundo Chickering e Camson, 1987, a aprendizagem ativa vai além de simplesmente ouvir; os alunos também devem participar ativamente lendo, escrevendo, discutindo ou resolvendo problemas para realmente absorver e compreender o conteúdo. Desta forma
+A forma como alguém realiza a sua leitura impacta diretamente no seu aprendizado. Para Bonwell; Eison (#cite(<bonwell1991active>, form: "year")), muitos professores acreditam que toda aprendizagem é ativa por natureza, argumentando que os alunos estão envolvidos ativamente mesmo durante palestras formais na sala de aula. No entanto, segundo Chickering e Camson (#cite(<chickering1987seven>, form: "year")), a aprendizagem ativa vai além de simplesmente ouvir; os alunos também devem participar ativamente lendo, escrevendo, discutindo ou resolvendo problemas para realmente absorver e compreender o conteúdo. Desta forma
 
 
-zsacdasdsadasd 
------------------------------------ 
+// ==================== citação direta + 3 linha ==========================
+#pad(left: 4cm)[
+  #set text(size: 11pt)
+  #set par(justify: true, leading: 0.5em)
+o mais importante é que, para estar ativamente envolvido, os alunos devem se envolver em tarefas de pensamento de ordem superior, como análise, síntese e avaliação. Dentro deste contexto, propõe-se que estratégias que promovem a aprendizagem ativa sejam definidas como atividades instrucionais que envolvem os alunos em fazer coisas e pensar sobre o que estão fazendo. #cite(<bonwell1991active>, supplement: [p.5])
+]
+// ==================== citação direta + 3 linha ==========================
+
+É nesse contexto que acreditamos que a leitura pode ser ativa quando o leitor é estimulado a pensar, a deduzir, a avaliar. Esses estímulos abrem a possibilidade de engajamento desse leitor de forma ativa. Dessa forma, é preciso compreender que animações de objetos em uma tela não farão, neste caso, a criança se engajar ao ponto de realizar uma leitura ativa.
+Em suma, ressaltamos a distinção entre leitura passiva e leitura ativa, enfatizando que na leitura passiva, o leitor apenas recebe o conteúdo não sendo um agente co-participe de sua aprendizagem. Sendo assim, o estímulo ao pensamento crítico e reflexivo durante a leitura é fundamental para promover um engajamento ativo do leitor, muito além das simples animações
+de objetos na tela.
+
+Destacamos que os livros digitais devem ser concebidos para estimular a participação ativa da criança, oferecendo oportunidades para ela se envolver e interagir com o conteúdo. Isso sugere uma conexão direta com os princípios da ACD, que enfatizam a importância da cooperação e interação entre os participantes durante uma atividade compartilhada.
+
+É necessário o envolvimento ativo por parte do leitor para promover uma compreensão mais profunda e uma participação mais significativa na atividade de leitura. Esse tipo de envolvimento ativo do leitor pode ser considerado como um aspecto da Atenção Conjunta Digital, já que envolve a participação ativa e compartilhada entre o leitor e o conteúdo digital.
+
+Portanto, está tese destaca a importância de promover a ACD nos livros digitais, reconhecendo-a como um elemento crucial para garantir o envolvimento ativo e significativo da criança na atividade de leitura.
 
 
 
------------------------------ 
-
-#v(3cm)
-
-
-parei na página 68 na citação observação falta inserir citaçoes nas paginas 66 e 67
-
- . 
- 
-
-
-
-
-
-
-// ============== FIGURA ==============
-#v(1em)
-#v(0.5cm)
-#grid(
-  columns: 100%,
-  rows: (auto, auto),
-  row-gutter: 0.3cm, // Espaço entre a figura e a fonte
-  align: center,
-  [
+// // ============== FIGURA ==============
+// #v(1em)
+// #v(0.5cm)
+// #grid(
+//   columns: 100%,
+//   rows: (auto, auto),
+//   row-gutter: 0.3cm, // Espaço entre a figura e a fonte
+//   align: center,
+//   [
     
-  ],
-  [
-    #text(size: 0.85em)[Fonte: O autor (2024).]
-  ]
-)
-#v(0.5cm)
+//   ],
+//   [
+//     #text(size: 0.85em)[Fonte: O autor (2024).]
+//   ]
+// )
+// #v(0.5cm)
 
-// ============== FIGURA ============== 
-
-#pagebreak()
-
+// // ============== FIGURA ============== 
