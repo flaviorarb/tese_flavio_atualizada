@@ -1,3 +1,5 @@
+#import "/config_abnt.typ": *
+#show: aplicar-regras
 
 // Exibe a numeração da página no canto superior direito conforme ABNT (seguindo a contagem do arquivo anterior)
 
@@ -43,9 +45,7 @@ linguística estudarem o enunciado que é produzido pelo sujeito, porém utiliza
 
 
 // ==================== citação direta + 3 linha ==========================
-#pad(left: 4cm)[
-  #set text(size: 11pt)
-  #set par(justify: true, leading: 0.5em)
+#clonga[
 linguista da enunciação e consequentemente o principal representante do que
 se convencionou chamar teoria da enunciação. [...] O lugar desse autor é singular no contexto histórico em que suas reflexões foram produzidas: o apogeu do estruturalismo nas ciências humanas como método rigoroso de análise de fenômenos antes excluídos da investigação científica. #cite(<flores_teixeira2008>, supplement: [p.29, destaque do autor]).
 ]
@@ -60,5 +60,74 @@ significativamente para a evolução da teoria linguística.
 O pioneirismo de Émile Benveniste desenvolveu vários estudos linguísticos baseados
 no estruturalismo saussuriano procurando explicar um modelo enunciativo de análise da língua de acordo com Flores e Teixeira (#cite(<flores_teixeira2008>, form: "year")). Dos estudos saussurianos, Benveniste traz alguns princípios estruturalistas como a estrutura do signo e a dicotomia da língua e fala. Nesse ponto específico dessa dicotomia, Saussure foca na estrutura da língua
 
+// ==================== citação direta + 3 linha ==========================
+#citacao-longa()[
+linguista da enunciação e consequentemente o principal representante do que
+se convencionou chamar teoria da enunciação. [...] O lugar desse autor é singular no contexto histórico em que suas reflexões foram produzidas: o apogeu do estruturalismo nas ciências humanas como método rigoroso de análise de fenômenos antes excluídos da investigação científica. #cite(<flores_teixeira2008>, supplement: [p.29, destaque do autor]).
+]
 
+
+ #container(legenda: "População", tipo: "tabela", origem: "IBGE (2023)")[
+   #tabela(columns: 2,
+     table.hline(stroke: 1.5pt),
+     [*Região*], [*População*],
+     table.hline(stroke: 0.75pt),
+     [Nordeste], [57M],
+     table.hline(stroke: 1.5pt),
+   )
+]
+
+#container(legenda: "População", tipo: "tabela", origem: "IBGE (2023)")[
+   #tabela(columns: 2,
+     table.hline(stroke: 1.5pt),
+     [*Região*], [*População*],
+     table.hline(stroke: 0.75pt),
+     [Nordeste], [57M],
+     [Nordeste], [57M],
+     [Nordeste], [57M],
+     [Nordeste], [57M],
+     [Nordeste], [57M],
+     [Nordeste], [57M],
+     [Nordeste], [57M],
+     [Nordeste], [57M],
+     [Nordeste], [57M],
+     [Nordeste], [57M],
+     [Nordeste], [57M],
+     [Nordeste], [57M],
+     [Nordeste], [57M],
+     [Nordeste], [57M],
+     [Nordeste], [57M],
+     [Nordeste], [57M],
+     [Nordeste], [57M],
+     [Nordeste], [57M],
+     [Nordeste], [57M],
+     [Nordeste], [57M],
+     [Nordeste], [57M],
+
+     table.hline(stroke: 1.5pt),
+   )
+]
+
+#figure(
+  table(
+    columns: 2,
+    table.hline(stroke: 1.5pt),
+    [*Região*], [*População*],
+    table.hline(stroke: 0.75pt),
+    [Nordeste], [57M],
+    table.hline(stroke: 1.5pt),
+  )
+)
+#pagebreak()
+
+
+
+
+ #container(legenda: "Glossário", tipo: "quadro", origem: "O autor")[
+   #quadro(columns: 2,
+     [*Termo*], [*Definição*],
+     [Algoritmo], [Sequência finita de instruções],
+   )
+ ]
+// ==================== citação direta + 3 linha ==========================
 PAREI NA PÁGINA 70

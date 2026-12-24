@@ -1,14 +1,15 @@
 
 //#import "@preview/abntyp:0.1.5": *
 #import "abntyp/lib.typ": *
-
-
-
+#import "/config_abnt.typ": *
+//#import "config_abnt.typ": aplicar-regras
 // Configurações do Template
 #show: normas-abnt.with(
   fonte: "Times New Roman", // ou "Arial"
  // arquivo-bibliografia: "../pos_text/referencias.bib", // opcional
 )
+
+#show:  aplicar-regras 
 
 #include "pre_text/capa.typ"
 #include "pre_text/contracapa.typ"

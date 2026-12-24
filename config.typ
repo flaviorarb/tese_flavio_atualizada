@@ -1,5 +1,6 @@
 // utils.typ
 
+
 // 1. Função que automatiza a criação do quadro
 #let quadro(titulo: "", corpo: [], label: none, fonte: "Elaborado pelo autor (2026).") = {
   figure(

@@ -1,3 +1,5 @@
+#import "/config_abnt.typ": *
+#show: aplicar-regras
 
 #import "@preview/tablex:0.0.8": tablex
 #import "@preview/subpar:0.2.2"
@@ -63,12 +65,10 @@ estende ao longo da vida do indivíduo.
 Para @Moore1995JointAttention, no final do primeiro ano de vida, os bebês começam a demonstrar um interesse crescente por objetos e eventos externos. Essa mudança leva a uma nova forma de interação social triádica, que envolve o bebê, o objeto e o outro (cuidador). Os bebês têm uma tarefa difícil, segundo esses autores, de aprenderem a coordenar sua atenção e
 ações em relação aos objetos e às pessoas ao seu redor.
 
-#pad(left: 4cm)[
-  #set text(size: 11pt)
-  #set par(justify: true, leading: 0.5em)
-  Na literatura contemporânea sobre desenvolvimento infantil, esses primeiros episódios coordenados de atenção conjunta são amplamente reconhecidos como significativos em várias dimensões básicas do desenvolvimento.Adamson e Bakeman (1991) argumentam que '[...] episódios de atenção compartilhada são retratados de várias maneiras como momentos de regulação mútua Esse afeto e resolução de problemas, negociação de intenções comunicativas e compartilhamento de significado cultural.  (Moore;Dukan, #cite(<Moore1995JointAttention>, form:"year"), p. 15, tradução nossa).#footnote[Tradução do original: In the contemporary litera-ture concerned with child development, these early
-coordinated episodes of joint attention are now widely recognized as functionally significant across
-several basic dimensions of development. Adamson and Bakeman (l991) have argued that '[...] episodes of shared attention are pictured variously as moments for the mutual regulation of affect and of problem solving, for the negotiation of com-municative intentions, and for the sharing of cultural meaning'[...] (Dukan; Moore, 2014, p.15)]
+
+
+#citacao-longa()[
+  Na literatura contemporânea sobre desenvolvimento infantil, esses primeiros episódios coordenados de atenção conjunta são amplamente reconhecidos como significativos em várias dimensões básicas do desenvolvimento.Adamson e Bakeman (1991) argumentam que '[...] episódios de atenção compartilhada são retratados de várias maneiras como momentos de regulação mútua Esse afeto e resolução de problemas, negociação de intenções comunicativas e compartilhamento de significado cultural.  (Moore;Dukan, #cite(<Moore1995JointAttention>, form:"year"), p. 15, tradução nossa). #footnote[Tradução do original: In the contemporary litera-ture concerned with child development, these early coordinated episodes of joint attention are now widely recognized as functionally significant across several basic dimensions of development. Adamson and Bakeman (l991) have argued that '[...] episodes of shared attention are pictured variously as moments for the mutual regulation of affect and of problem solving, for the negotiation of com-municative intentions, and for the sharing of cultural meaning'[...] (Dukan; Moore, 2014, p.15)]
 ]
 
 // #cite(<Moore1995JointAttention> [p. 15])
@@ -347,9 +347,7 @@ elas se comuniquem sobre o carro de forma mais eficiente e eficaz.
 Essas três competências cognitivas levam a criança à revolução dos nove meses. É nessa idade que os bebês desenvolvem a Atenção Conjunta. Desse modo, Tomasello chega a uma conclusão sobre o que difere os primatas humanos e não-humanos que é a percepção que temos dos coespecíficos, assim, há uma compreensão de que o outro também é um ser intencional igual a si próprio, essa habilidade é única e exclusiva do homem, porém essa competência não
 surge do nada, ela inicia-se na ontogênese humana ainda muito cedo na criança. Desta forma:
 
-#pad(left: 4cm)[
-  #set text(size: 11pt)
-  #set par(justify: true, leading: 0.5em)
+#clonga()[
 a compreensão humana dos outros como seres intencionais surge inicialmente
 por volta dos nove meses de idade, mas seu verdadeiro poder se manifesta-se
 apenas gradualmente à medida que as crianças passam a utilizar ativamente
@@ -424,9 +422,7 @@ Partindo da Atenção Conjunta em seu formato convencional — caracterizado pel
 
 Essa nova dinâmica interacional revelou uma modalidade inédita de manifestação da Atenção Conjunta (AC), operacionalizada mesmo diante da ausência de um interlocutor coautêntico no espaço físico imediato. Na cena em tela, a criança, o objeto e o narrador virtual — exercendo o papel de um tipo diferenciado de interlocutor, no caso do desenho animado Pocoyo — engajaram-se em um fluxo interativo convergente, ensejando a emergência de uma especificidade atencional denominada Atenção Conjunta Virtual (ACV). Essa categoria conceitual é definida por #cite(<costa_filho-marianne2018>, form: "prose", supplement: [p. 515]) como um "acontecimento entre sujeitos que interagem em espaços diferentes". Nessa mesma perspectiva analítica, os autores assinalam que a mediação virtual reconfigura os papéis tradicionais da tríade interacional, alterando não apenas os canais de engajamento perceptivo, mas também a própria natureza da reciprocidade comunicativa.
 
-#pad(left: 4cm)[
-  #set text(size: 11pt)
-  #set par(justify: true, leading: 0.5em)
+#clonga[
 por meio da análise da Atenção Conjunta virtual que, independentemente da
 realidade em que estejam situados os sujeitos envolvidos na ação partilhada,
 o ponto de interseção dos referidos processos é a situação sobre a qual se
@@ -474,8 +470,7 @@ integrante da nossa experiência cotidiana, sendo igualmente relacionado à real
 
 Sendo assim, é preciso compreender que o virtual está muito além do meio digital, dessa maneira o virtual está em qualquer coisa, assim o virtual também está presente fora do contexto tecnológico. Lévy apresenta diversas situações que demonstram a presença do virtual em
 diversos contextos totalmente distintos das tecnologias. O virtual é ubíquo, sendo assim é
-possível perceber o virtual no processo ontogênico do desenvolvimento do ser humano. A @a_oposicao_entre_o_virtual_e_o_real mostra, de forma hipotética, sete fases da vida de um ser humano, desde a infância
-até a velhice. Partindo da fase do bebê representada pela silhueta preta de uma criança engatinhando, todas as próximas fases que esse bebê passará na sua vida se tornarão reais no momento que elas forem atualizadas.
+possível perceber o virtual no processo ontogênico do desenvolvimento do ser humano. A @a_oposicao_entre_o_virtual_e_o_real mostra, de forma hipotética, sete fases da vida de um ser humano, desde a infância até a velhice. Partindo da fase do bebê representada pela silhueta preta de uma criança engatinhando, todas as próximas fases que esse bebê passará na sua vida se tornarão reais no momento que elas forem atualizadas.
 
 
 // ============== FIGURA ==============
@@ -684,9 +679,7 @@ A forma como alguém realiza a sua leitura impacta diretamente no seu aprendizad
 
 
 // ==================== citação direta + 3 linha ==========================
-#pad(left: 4cm)[
-  #set text(size: 11pt)
-  #set par(justify: true, leading: 0.5em)
+#clonga[
 o mais importante é que, para estar ativamente envolvido, os alunos devem se envolver em tarefas de pensamento de ordem superior, como análise, síntese e avaliação. Dentro deste contexto, propõe-se que estratégias que promovem a aprendizagem ativa sejam definidas como atividades instrucionais que envolvem os alunos em fazer coisas e pensar sobre o que estão fazendo. #cite(<bonwell1991active>, supplement: [p.5])
 ]
 // ==================== citação direta + 3 linha ==========================

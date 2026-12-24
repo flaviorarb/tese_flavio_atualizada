@@ -1,4 +1,8 @@
 // Páginas iniciais sem número (Capa, Sumário, etc.)
+
+#import "/config_abnt.typ": *
+
+
 #set page(
   header: align(right)[
     #context counter(page).display()

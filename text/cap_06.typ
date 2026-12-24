@@ -1,23 +1,26 @@
+#import "/config_abnt.typ": *
+
 #import "@preview/tablex:0.0.8": tablex
 #import "@preview/subpar:0.2.2"
 #show figure: set block(breakable: true)
-#show figure: set figure(gap: 15pt)
+#show figure: set figure(gap: 10pt)
 
 // 1. Define que a legenda (caption) ficará no topo (top)
 #set figure.caption(position: top)
 
-// 2. Define que a legenda (caption) terá o separador " – "
+ // 2. Define que a legenda (caption) terá o separador " – "
 #set figure.caption(separator: [ – ])
 
-// 2. Regra para Quadros: define o nome "Quadro"
-#show figure.where(kind: "quadro"): set figure(supplement: [Quadro], gap: 0.65em)
+// // 2. Regra para Quadros: define o nome "Quadro"
+// #show figure.where(kind: "quadro"): set figure(supplement: [Quadro], gap: 0.65em)
 
-#show figure.where(kind: "quadro"): it => {
-  it
-}
+// #show figure.where(kind: "quadro"): it => {
+//   it
+// }
 
 // ================================================================
 // 
+
 // Exibe a numeração da página no canto superior direito conforme ABNT (seguindo a contagem do arquivo anterior)
 
 #set page(
@@ -100,26 +103,40 @@ O quadro a seguir foi desenvolvido com o objetivo de transcrever as análises co
 
 // ************* Quadro 8 - Análise do participante Gabriel *************
 
-#let img(path, w: 3cm) = {
-  if path != "" {
-    image(path, width: w)
-  } else {
-    // célula vazia se não houver imagem
-  }
-}
-#figure(
+// #let img(path, w: 3cm) = {
+//   if path != "" {
+//     image(path, width: w)
+//   } else {
+//     // célula vazia se não houver imagem
+//   }
+// }
+//#let img(caminho) = image(caminho, width: 2.4cm, fit: "contain")
+
+#quadro-longo(
+  caption: [Análise do participante Gabriel.],  
+  fonte: [O autor (2024).],
+  rotulo: "quadro_gabriel",
+
   table(
-    columns: (auto, 3.5em, auto, auto, auto, auto),
-    table.header([*Linha*], [*Tempo*], [*Imagem da Cena*], [*Plano Gestual*], [*Plano Vocal*], [*Plano do Olhar*]),
-    align: (
-      center + horizon,
-      center + horizon,
-      left + horizon,
-      left + horizon,
-      left + horizon,
+    columns: (auto, 3.5em, auto, auto, auto, auto), // 6 colunas
+
+    table.header(
+      status-continuacao(6), // <-- Substitui todo aquele bloco!
+      [*Linha*], [*Tempo*], [*Imagem da Cena*], [*Plano Gestual*], [*Plano Vocal*], [*Plano do Olhar*],
     ),
 
-    // Linha 1
+    // align: (
+    //   center + horizon,
+    //   center + horizon,
+    //   left + horizon,
+    //   left + horizon,
+    //   left + horizon,
+    // ),
+
+
+    // Linhas de conteúdo
+  
+// Linha 1
     [1], [00:23], [], [], [Então é um sonho! (ACD)], [],
 
     // Linha 2
@@ -128,7 +145,7 @@ O quadro a seguir foi desenvolvido com o objetivo de transcrever as análises co
     // Linha 3
     [3],
     [02:01],
-    img("../img/gabriel/gabriel_thumb_01_l03.png"),
+    [#image("/img/gabriel/gabriel_thumb_01_l03.png")],
     [(gestos icônico) Enruga a testa],
     [Ma... madelen... mag... (ACD)],
     [],
@@ -139,7 +156,7 @@ O quadro a seguir foi desenvolvido com o objetivo de transcrever as análises co
     // Linha 5
     [5],
     [02:12],
-    img("../img/gabriel/gabriel_thumb_02_l05.png"),
+    [#imagem("/img/gabriel/gabriel_thumb_02_l05.png")],
     [(gesto icônico ou pantomímico) Levanta o braço direito com punho fechado e faz um movimento em parábola para frente. Em um movimento de socar o ar.],
     [Tá acontecendo a maior briga... pá-pá, pá, pá! (ACD)],
     [],
@@ -153,7 +170,7 @@ O quadro a seguir foi desenvolvido com o objetivo de transcrever as análises co
     // Linha 8
     [8],
     [02:28],
-    img("../img/gabriel/gabriel_thumb_03_l08.png"),
+    [#imagem("/img/gabriel/gabriel_thumb_03_l08.png")],
     [(gesto dêitico) Aponta com o dedo indicador],
     [Ai... Esse aqui não vou ler não! (AC direta)],
     [olha novamente para o pesquisador],
@@ -161,7 +178,7 @@ O quadro a seguir foi desenvolvido com o objetivo de transcrever as análises co
     // Linha 9
     [9],
     [03:05],
-    img("../img/gabriel/gabriel_thumb_04_l09.png"),
+    [#imagem("/img/gabriel/gabriel_thumb_04_l09.png")],
     [],
     [Assistir a briga ou separa a briga?],
     [No final da frase, Gabriel olha para pesquisador],
@@ -169,7 +186,7 @@ O quadro a seguir foi desenvolvido com o objetivo de transcrever as análises co
     // Linha 10
     [10],
     [03:09],
-    img("../img/gabriel/gabriel_thumb_05_l10.png"),
+    [#imagem("/img/gabriel/gabriel_thumb_05_l10.png")],
     [],
     [O mais correto seria separar!],
     [Ainda olhando para pesquisador],
@@ -177,21 +194,21 @@ O quadro a seguir foi desenvolvido com o objetivo de transcrever as análises co
     // Linha 11
     [11],
     [03:39],
-    img("../img/gabriel/gabriel_thumb_06_l11.png"),
+    [#imagem("/img/gabriel/gabriel_thumb_06_l11.png")],
     [Mão esquerda quase fechada com o polegar estendido apontando para o próprio peito],
     [Se é pra fazer alguma coisa... eu separo a briga],
     [],
 
     // Linha 12
-    [12], [03:41], img("../img/gabriel/gabriel_thumb_07_l12.png"), [Clica no botão "separar a briga"], [], [],
+    [12], [03:41], [#imagem("/img/gabriel/gabriel_thumb_07_l12.png")], [Clica no botão "separar a briga"], [], [],
 
     // Linha 13
-    [13], [04:24], img("../img/gabriel/gabriel_thumb_08_l13.png"), [], [], [Olha para todos os cantos da tela],
+    [13], [04:24], [#imagem("/img/gabriel/gabriel_thumb_08_l13.png")], [], [], [Olha para todos os cantos da tela],
 
     // Linha 14
     [14],
     [04:28],
-    img("../img/gabriel/gabriel_thumb_09_l14.png"),
+    [#imagem("/img/gabriel/gabriel_thumb_09_l14.png")],
     [Aponta para a seta azul],
     [Posso descer? É pra fazer o que? Atenção Conjunta no formato de atenção de acompanhamento],
     [Olha para o pesquisador],
@@ -199,7 +216,7 @@ O quadro a seguir foi desenvolvido com o objetivo de transcrever as análises co
     // Linha 15
     [15],
     [04:32],
-    img("../img/gabriel/gabriel_thumb_10_l15.png"),
+    [#imagem("/img/gabriel/gabriel_thumb_10_l15.png")],
     [(gesto icônico) Gabriel faz um movimento com o braço direito simulando deslizar o dedo no movimento de cima para baixo.],
     [Agora é pra col... arrastar o dedo pra baixo],
     [No fim da fala ele olha para o pesquisador],
@@ -208,16 +225,16 @@ O quadro a seguir foi desenvolvido com o objetivo de transcrever as análises co
     [16], [04:33], [], [], [Você acha que é isso?], [Fala o pesquisador],
 
     // Linha 17
-    [17], [04:34], img("../img/gabriel/gabriel_thumb_11_l17.png"), [], [Acho, né], [Olhando para tela],
+    [17], [04:34], [#imagem("/img/gabriel/gabriel_thumb_11_l17.png")], [], [Acho, né], [Olhando para tela],
 
     // Linha 18
-    [18], [04:37], img("../img/gabriel/gabriel_thumb_12_l18.png"), [Arrasta para baixo a 1ª vez], [Né não!], [],
+    [18], [04:37], [#imagem("/img/gabriel/gabriel_thumb_12_l18.png")], [Arrasta para baixo a 1ª vez], [Né não!], [],
 
     // Linha 19
     [19], [04:38], [], [Dá dois toques na tela], [apertar?], [],
 
     // Linha 20
-    [20], [04:40], img("../img/gabriel/gabriel_thumb_13_l20.png"), [Gabriel arrasta o dedo para baixo 2 vezes], [], [],
+    [20], [04:40], [#imagem("/img/gabriel/gabriel_thumb_13_l20.png")], [Gabriel arrasta o dedo para baixo 2 vezes], [], [],
 
     // Linha 21
     [21], [04:50], [], [], [Né não!], [Olha para o pesquisador],
@@ -228,7 +245,7 @@ O quadro a seguir foi desenvolvido com o objetivo de transcrever as análises co
     // Linha 23
     [23],
     [05:09],
-    img("../img/gabriel/gabriel_thumb_14_l23.png"),
+    [#imagem("/img/gabriel/gabriel_thumb_14_l23.png")],
     [],
     [Foi esse bichinho que ela viu!],
     [Fala do pesquisador],
@@ -236,7 +253,7 @@ O quadro a seguir foi desenvolvido com o objetivo de transcrever as análises co
     // Linha 24
     [24],
     [05:10],
-    img("../img/gabriel/gabriel_thumb_15_l24.png"),
+    [#imagem("/img/gabriel/gabriel_thumb_15_l24.png")],
     [],
     [Parece realmente um tatu bolinha!],
     [(AC) Olha para o pesquisador],
@@ -244,7 +261,7 @@ O quadro a seguir foi desenvolvido com o objetivo de transcrever as análises co
     // Linha 25
     [25],
     [10:20],
-    img("../img/gabriel/gabriel_thumb_16_l25.png"),
+    [#imagem("/img/gabriel/gabriel_thumb_16_l25.png")],
     [Expressão de aversão (gesto icônico)],
     [Meu Deus!],
     [],
@@ -252,24 +269,15 @@ O quadro a seguir foi desenvolvido com o objetivo de transcrever as análises co
     // Linha 26
     [26],
     [10:23],
-    img("../img/gabriel/gabriel_thumb_17_l26.png"),
+    [#imagem("/img/gabriel/gabriel_thumb_17_l26.png")],
     [Continuação da expressão de aversão (gesto icônico)],
     [Que coisa horrorosa!],
     [],
-
-    // Linha 26
-    [27], [14:27], img("../img/gabriel/gabriel_thumb_18_l27.png"), [toca na tela (gesto icônico)], [Olá!], [],
-
-    // A última célula com stroke: none remove todas as bordas ao redor dela
-    table.cell(colspan: 6, stroke: none, align: left)[
-      #set text(size: 11pt)
-      Fonte: O autor (2024)
-    ],
+    // Linha 27
+    [27], [14:27], [#imagem("/img/gabriel/gabriel_thumb_18_l27.png")], [toca na tela (gesto icônico)], [Olá!], [],
+       
   ),
-  caption: [Análise do participante Gabriel.],
-  kind: "quadro",
-  supplement: [Quadro],
-) <quadro_gabriel>
+)
 
 O livro interativo digital utilizado nesta pesquisa contém diversos recursos multimodais do tipo imagético (Kress e van Leeuwen (1996), que possibilitam a interação do leitor com a história que está sendo lida. Entre vários tipos, a utilização de vídeos animados é uma delas. A história começa com uma animação que dura aproximadamente uns 20 segundos.
 
@@ -339,29 +347,33 @@ Diferente de Gabriel, que optou por uma leitura em voz alta, Rosa escolheu reali
 
 // ************* Quadro 8 - Análise do participante Gabriel *************
 
-#let img(path, w: 3cm) = {
-  if path != "" {
-    image(path, width: w)
-  } else {
-    // célula vazia se não houver imagem
-  }
-}
-#figure(
+// #let img(path, w: 3cm) = {
+//   if path != "" {
+//     image(path, width: w)
+//   } else {
+//     // célula vazia se não houver imagem
+//   }
+// }
+
+#quadro-longo(
+  caption: [Análise do participante Rosa.],  
+  fonte: [O autor (2024).],
+  rotulo: "quadro_rosa",
+
   table(
-    columns: (auto, 3.5em, auto, auto, auto, auto),
-    table.header([*Linha*], [*Tempo*], [*Imagem da Cena*], [*Plano Gestual*], [*Plano Vocal*], [*Plano do Olhar*]),
-    align: (
-      center + horizon,
-      center + horizon,
-      left + horizon,
-      left + horizon,
-      left + horizon,
+    columns: (auto, 3.5em, auto, auto, auto, auto), // 6 colunas
+
+    table.header(
+      status-continuacao(6), // <-- Substitui todo aquele bloco!
+      [*Linha*], [*Tempo*], [*Imagem da Cena*], [*Plano Gestual*], [*Plano Vocal*], [*Plano do Olhar*],
     ),
+
+    // Linhas de conteúdo
 
     // Linha 1
     [1],
     [00:00 até 24:20],
-    img("../img/rosa/rosa_thumb_01_l01.png"),
+    [#image("../img/rosa/rosa_thumb_01_l01.png")],
     [Rosa senta-se com uma postura ereta com os braços cruzados na frente do tablet.],
     [],
     [Rosa faz varredura na tela, movendo o globo ocular para todas as direções. Ela olha para cima para baixo e para os lados da tela tentando captar o máximo de informação durante os 20 segundos iniciais da Animação.],
@@ -369,7 +381,7 @@ Diferente de Gabriel, que optou por uma leitura em voz alta, Rosa escolheu reali
     // Linha 2
     [2],
     [01:43],
-    img("../img/rosa/rosa_thumb_02_l02.png"),
+    [#image("../img/rosa/rosa_thumb_02_l02.png")],
     [Após alguns momentos, ela muda a postura apoiando seu queixo sobre as mãos, com os cotovelos apoiados na mesa. (referência de foco de atenção).],
     [],
     [],
@@ -377,7 +389,7 @@ Diferente de Gabriel, que optou por uma leitura em voz alta, Rosa escolheu reali
     // Linha 3
     [3],
     [03:14],
-    img("../img/rosa/rosa_thumb_03_l03.png"),
+    [#image("../img/rosa/rosa_thumb_03_l03.png")],
     [Rosa faz uma expressão facial com as extremidades da boca para baixo (num gesto de dúvida).
 
       (gesto emblemático)],
@@ -385,12 +397,12 @@ Diferente de Gabriel, que optou por uma leitura em voz alta, Rosa escolheu reali
     [],
 
     // Linha 4
-    [4], [06:42], img("../img/rosa/rosa_thumb_04_l04.png"), [leve sorriso. (gesto emblemático)], [], [],
+    [4], [06:42], [#image("../img/rosa/rosa_thumb_04_l04.png")], [leve sorriso. (gesto emblemático)], [], [],
 
     // Linha 5
     [5],
     [07:43],
-    img("../img/rosa/rosa_thumb_05_l05g.jpg"),
+    [#image("../img/rosa/rosa_thumb_05_l05g.jpg")],
     [sorriso "mais forte".
       (gesto emblemático)],
     [],
@@ -399,7 +411,7 @@ Diferente de Gabriel, que optou por uma leitura em voz alta, Rosa escolheu reali
     // Linha 6
     [6],
     [09:01],
-    img("../img/rosa/rosa_thumb_06_l06.png"),
+    [#image("../img/rosa/rosa_thumb_06_l06.png")],
     [Novamente Rosa fez a expressão com as extremidades da boca para baixo e levantou a mão direita para cima. (gesto emblemático)],
     [],
     [],
@@ -407,7 +419,7 @@ Diferente de Gabriel, que optou por uma leitura em voz alta, Rosa escolheu reali
     // Linha 7
     [7],
     [09:44],
-    img("../img/rosa/rosa_thumb_07_l07.png"),
+    [#image("../img/rosa/rosa_thumb_07_l07.png")],
     [gesto de estranheza após ler a descrição do Sr. Gratus (gesto emblemático)],
     [],
     [],
@@ -415,7 +427,7 @@ Diferente de Gabriel, que optou por uma leitura em voz alta, Rosa escolheu reali
     // Linha 8
     [8],
     [10:46],
-    img("../img/rosa/rosa_thumb_08_l08.png"),
+    [#image("../img/rosa/rosa_thumb_08_l08.png")],
     [Rosa gira a cabeça para direita em direção ao pesquisador e abre bem os olhos junto com a boca em um sinal de espanto com o que viu],
     [],
     [Olha para pesquisador],
@@ -423,38 +435,30 @@ Diferente de Gabriel, que optou por uma leitura em voz alta, Rosa escolheu reali
     // Linha 9
     [9],
     [13:10],
-    img("../img/rosa/rosa_thumb_09_l09.png"),
+    [#image("../img/rosa/rosa_thumb_09_l09.png")],
     [aproxima o rosto para observar um dos seres iguais ao Sr. Gratus.],
     [],
     [],
 
     // Linha 10
-    [10], [13:55], img("../img/rosa/rosa_thumb_10_l10.png"), [gesto icônico de estranheza (gesto emblemático)], [], [],
+    [10], [13:55], [#image("../img/rosa/rosa_thumb_10_l10.png")], [gesto icônico de estranheza (gesto emblemático)], [], [],
 
     // Linha 11
-    [11], [15:17], img("../img/rosa/rosa_thumb_11_l11.png"), [Sorriso (gesto emblemático)], [], [],
+    [11], [15:17], [#image("../img/rosa/rosa_thumb_11_l11.png")], [Sorriso (gesto emblemático)], [], [],
 
     // Linha 12
     [12],
     [18:17],
-    img("../img/rosa/rosa_thumb_12_l12.png"),
+    [#image("../img/rosa/rosa_thumb_12_l12.png")],
     [expressão de estranheza novamente. (gesto emblemático)],
     [],
     [],
 
     // Linha 13
-    [13], [20:14], img("../img/rosa/rosa_thumb_13_l13.png"), [visualizando sua trilha], [], [],
+    [13], [20:14], [#image("../img/rosa/rosa_thumb_13_l13.png")], [visualizando sua trilha], [], [],
 
-    // A última célula com stroke: none remove todas as bordas ao redor dela
-    table.cell(colspan: 6, stroke: none, align: left)[
-      #set text(size: 11pt)
-      Fonte: O autor (2024)
-    ],
   ),
-  caption: [Análise da participante Rosa.],
-  kind: "quadro",
-  supplement: [Quadro],
-) <quadro_rosa>
+)
 
 Rosa inicia sua leitura fazendo uma varredura em toda tela, movendo o globo ocular para todas as direções. Ela olha para cima, para baixo e para os lados da tela tentando captar o máximo de informação durante os 20 segundos iniciais da animação.
 
@@ -481,10 +485,10 @@ Após essa análise visual, Rosa inicia sua leitura ereta com os braços cruzado
   // Espaçamento entre os itens na Vertical
   stroke: 0.0pt + luma(120),
   // Espessura e cor da borda
-  caption: [Plano gestual e plano do olhar realizado por Rosa.],
+  //aption: [Plano gestual e plano do olhar realizado por Rosa.],
   label: <fig:planoGestualOlhar_rosa>,
   grid.cell(colspan: 2)[
-    Fonte: O autor (2024)
+    Fonte: O autor (2024) 
   ],
 )
 
@@ -514,6 +518,9 @@ O plano do olhar, que faz parte do envelope multimodal, é o primeiro recurso mu
     Fonte: O autor (2024)
   ],
 )
+
+
+
 
 Esse recurso multimodal feito por Rosa ocorre após ela terminar de ler o texto @02b, trecho no qual descreve como era o tipo de bicho esquisito parecido como um tatu-bola. Esse gesto produzido marca o foco de atenção conjunta entre Rosa e o narrador para um evento (o enredo da história). Logo em seguida, ela clica (toca) com o indicador direito no botão “continuar” seguindo sua leitura.
 
@@ -610,3 +617,180 @@ Rosa lê a drescrição do Sr. Gratus [... parei na pagina 150 do pdf]
 
 // PPPPPPPPPPPPPPPPPPPP
 
+
+
+== Análise da participante Juan
+
+O contexto da cena em questão desenrolou-se no quarto de Juan, em uma mesa infantil de escrita. Juan, atualmente está cursando o segundo ano do ensino fundamental I e demonstra uma excelente habilidade no eixo de leitura. Juan optou, assim como Rosa, por realizar uma leitura silenciosa, sendo assim, em nenhum momento utilizou o Plano Vocal para interagir com a história, porém muitas vezes ele realizou a atenção conjunta redirecionada/composicional trocando o foco de atenção do livro interativo digital para o pesquisador que estava ao seu lado direito. É relevante destacar que as interações estabelecidas com o pesquisador ocorreram exclusivamente por meio de recursos multimodais gestuais, sem qualquer produção vocal. As únicas instâncias em que Juan se comunicou vocalmente com o pesquisador foram no início da pesquisa, conforme evidenciado na linha 3 do //@quadro-10, no trecho (00:49 - 00:50).
+
+Ao contrário do que ocorreu com Gabriel, que frequentemente se envolvia em
+enunciações verbais com o narrador virtual da história do Sr. Gratus, Juan adotou uma
+abordagem diferente. Juan preferiu fazer uma leitura silenciosa assim como fez a participante
+Rosa. As poucas interações realizadas com o pesquisador foram feitas a traves de gestos
+emblemáticos e apenas duas interações bem no início da leitura como forma de verificação,
+ocorrendo assim momentos de atenção conjunta composicional.
+
+Nos primeiros minutos, Juan se coloca na posição sentado com o braço esquerdo erguido
+para apoiar a cabeça, mais precisamente com a mão esquerda que apoia o queixo. Essa postura
+foi a preferida por Juan, sendo alternada apenas algumas vezes pela posição de braços cruzados
+em frente ao tablet, com o corpo levemente inclinado para a frente.
+
+Juan não dispõe de dispositivos eletrônicos, como smartphones ou tablets. No entanto,
+isso não o impediu de utilizar o equipamento eletrônico e interagir com a história de maneira
+bastante satisfatória. Mesmo sem possuir tais dispositivos, ele demonstra ser uma criança
+letrada no contexto tecnológico, graças ao uso pedagógico desses meios na escola. A análise
+detalhada do participante Juan será apresentada no próximo Quadro 10.
+
+#quadro-longo(
+  caption: [Análise do participante Juan.],
+  fonte: [O autor (2024).],
+  rotulo: "quadro_juan",
+
+  table(
+    columns: (auto, 3.5em, auto, auto, auto, auto), // 6 colunas
+
+    table.header(
+      status-continuacao(6),
+      [*Linha*], [*Tempo*], [*Imagem da Cena*], [*Plano Gestual*], [*Plano Vocal*], [*Plano do Olhar*],
+    ),
+
+    // Linhas de conteúdo
+
+    // Linha 1
+    [1],
+    [00:00 até 00:49],
+    [#image("../img/juan/juan_thumb_01_l01.png")],
+    [],
+    [],
+    [Movimentação dos olhos em todas as direções da tela.],
+
+    // Linha 2
+    [2],
+    [00:49],
+    [#image("../img/juan/juan_thumb_02_l02.png")],
+    [Juan põe o cotovelo esquerdo apoiado na mesa e com a mão na testa.],
+    [],
+    [],
+
+    // Linha 3
+    [3],
+    [00:49 até 00:50],
+    [#image("../img/juan/juan_thumb_03_l03.png")],
+    [Juan abre a mão, duas vezes, num movimento ritmado no momento que pronuncia as palavras "falar" e "em voz alta".],
+    [É pra eu falar... em voz alta?],
+    [Juan estava olhando para tela, olha para sua direita em direção ao pesquisador.],
+
+    // Linha 4
+    [4],
+    [00:51 até 00:53],
+    [#image("../img/juan/juan_thumb_04_l05.png")],
+    [],
+    [você que sabe, se você quiser! (fala do pesquisador)],
+    [],
+
+    // Linha 5
+    [5],
+    [01:37 até 01:40],
+    [#image("../img/juan/juan_thumb_05_l06.png")],
+    [],
+    [],
+    [Juan olha novamente para direita em direção ao pesquisador.],
+
+    // Linha 6
+    [6],
+    [01:37 até 01:39],
+    [#image("../img/juan/juan_thumb_06_l07.png")],
+    [movimenta a boca para o lado],
+    [],
+    [Olha para o pesquisador novamente.],
+
+    // Linha 7
+    [7],
+    [01:39 até 01:40],
+    [#image("../img/juan/juan_thumb_07_l08.png")],
+    [toca no botão "separar a briga"],
+    [],
+    [],
+
+    // Linha 8
+    [8],
+    [02:21 até 02:27],
+    [#image("../img/juan/juan_thumb_08_l11.png")],
+    [Juan clica várias vezes na seta, logo em seguida olha para o pesquisador no mesmo momento que abre os braços.],
+    [],
+    [Olha para o pesquisador com o objetivo de solucionar aquele problema.],
+
+    // Linha 9
+    [9],
+    [02:21 até 02:23],
+    [#image("../img/juan/juan_thumb_09_l11.png")],
+    [],
+    [Pra cima! (fala do pesquisador)],
+    [],
+
+    // Linha 10
+    [10],
+    [02:23 até 02:26],
+    [#image("../img/juan/juan_thumb_10_l13.png")],
+    [],
+    [ao contrário (fala do pesquisador)],
+    [],
+
+    // Linha 11
+    [11],
+    [03:53 até 03:58],
+    [#image("../img/juan/juan_thumb_11_l14.png")],
+    [Aponta com o dedo indicador direito para o botão "não pegar a gata por enquanto";],
+    [],
+    [olha para o pesquisador novamente volta a olhar para o pesquisador novamente],
+
+    // Linha 12
+    [12],
+    [03:53 até 03:58],
+    [#image("../img/juan/juan_thumb_12_l15.png")],
+    [Abre bem os olhos],
+    [],
+    [],
+
+    // Linha 13
+    [13],
+    [04:07 até 04:09],
+    [#image("../img/juan/juan_thumb_13_l16.png")],
+    [faz um gesto de estranheza, chegando até a enrugar a testa, com as opções disponíveis, e ele escolhe pegar o tatuzinho.],
+    [],
+    [faz ruptura de AC, olhando para o pesquisador [...] ],
+
+    // Linha 14
+    [14],
+    [04:26 até 04:32],
+    [#image("../img/juan/juan_thumb_14_l17.png")],
+    [Abre bem os olhos, fazendo um movimento para trás com um som de suspense bem alto. Depois faz um movimento ocular até a extremidade da tela.],
+    [],
+    [],
+
+    // Linha 15
+    [15],
+    [04:47 até 04:53],
+    [],
+    [Aponta para o botão "entrar na mansão"; Juan faz uma cara de assustado.],
+    [],
+    [Olha para o pesquisador.],
+
+    // Linha 16
+    [16],
+    [05:21 até 05:32],
+    [],
+    [Juan coloca o dedo indicador direito bem próximo do botão "ativar o app". Abre os braços, levanta os ombros como se dissesse "lógico eu ativo".],
+    [],
+    [Olha para o pesquisador, outra vez.],
+
+    // Linha 17
+    [17],
+    [05:35],
+    [],
+    [Abre bem os olhos após ler a mensagem “Risco ecológico”],
+    [],
+    [],
+
+  ),
+)

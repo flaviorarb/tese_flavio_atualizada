@@ -4,12 +4,11 @@
 /// - Legenda na parte superior: tipo, número, traço, título
 /// - Fonte na parte inferior
 /// - Centralizadas
-#let abnt-figure-setup() = {
+#let abnt-figure-setup(body) = {
   show figure: it => {
-    set align(center)
+    set align(center)  
     it
   }
-
   show figure.caption: it => {
     set text(size: 10pt)
     it
@@ -116,7 +115,7 @@
     height: altura,
     fit: resolved-fit,
     alt: alternativo,
-    page: pagina,
+    //page: pagina,
     format: formato,
     scaling: escala,
     icc: icc,
@@ -153,3 +152,84 @@
     #text(size: 10pt)[Nota: #conteudo]
   ]
 }
+
+// ==================================================================
+// QUADRO LONGO (quebra entre páginas e repete o cabeçalho no formato ABNT-IBGE)
+// ==================================================================
+
+#let quadro-longo(conteudo, caption: none, fonte: none, rotulo: none) = {
+  // Permite que a figure quebre de página
+  show figure: set block(breakable: true)
+  // Posiciona o caption (legenda) na parte superior conforme ABNT/IBGE
+  show figure.where(kind: "quadro"): set figure.caption(position: top)
+
+  let fig = figure(
+    kind: "quadro",
+    supplement: [Quadro],
+    caption: caption,
+    {
+      set table(stroke: 0.5pt + black)
+
+      // Marcador de início do quadro
+      context {
+        let num = str(counter(figure.where(kind: "quadro")).get().first())
+        metadata("qd-ini-" + num)
+      }
+
+      conteudo
+
+      // Marcador de fim do quadro
+      context {
+        let num = str(counter(figure.where(kind: "quadro")).get().first())
+        metadata("qd-fim-" + num)
+      }
+
+      if fonte != none {
+        v(0.3em, weak: true)
+        align(left)[
+          #set text(size: 10pt) //Ajusta o tamanho da fonte do quadro
+          #set par(first-line-indent: 0pt, justify: false)
+          *Fonte:* #fonte
+        ]
+      }
+    },
+  )
+  if rotulo != none {
+    [#fig #label(rotulo)]
+  } else {
+    fig
+  }
+}
+
+// Função auxiliar para exibir (continua), (continuação) e (conclusão)
+// no table.header de quadros e tabelas longas
+#let status-continuacao(colspan, kind: "quadro", prefixo: "qd") = {
+  table.cell(
+    colspan: colspan,
+    stroke: (top: none, left: none, right: none, bottom: 0.5pt + black),
+    inset: (bottom: 4pt, top: 0pt, left: 0pt, right: 0pt),
+    align: right,
+  )[
+    #context {
+      let pag-atual = here().page()
+      let num = str(counter(figure.where(kind: kind)).get().first())
+
+      let inis = query(metadata.where(value: prefixo + "-ini-" + num))
+      let fims = query(metadata.where(value: prefixo + "-fim-" + num))
+
+      let pag-ini = if inis.len() > 0 { inis.first().location().page() } else { pag-atual }
+      let pag-fim = if fims.len() > 0 { fims.last().location().page() } else { pag-atual }
+
+      set text(size: 10pt, style: "italic")
+      if pag-atual == pag-ini and pag-atual < pag-fim {
+        [(continua)]
+      } else if pag-atual > pag-ini and pag-atual < pag-fim {
+        [(continuação)]
+      } else if pag-atual > pag-ini and pag-atual == pag-fim {
+        [(conclusão)]
+      }
+    }
+  ]
+}
+
+

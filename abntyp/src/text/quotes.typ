@@ -77,7 +77,7 @@
   )
   v(1em)
   pad(left: 4cm)[
-    #set text(size: 10pt)
+    #set text(size: 11pt)
     #set par(
       leading: 1em * 0.65,
       first-line-indent: 0pt,

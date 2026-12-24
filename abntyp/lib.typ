@@ -75,6 +75,7 @@
 #import "src/text/figures.typ": *
 #import "src/text/tables.typ": *
 
+
 // Referencias
 #import "src/references/citation.typ": *        // Sistema autor-data (NBR 10520:2023)
 #import "src/references/numeric.typ": *         // Sistema numerico (NBR 10520:2023) - inspirado no abntex2-num.bst
